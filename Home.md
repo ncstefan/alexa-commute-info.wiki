@@ -4,6 +4,6 @@
 
 Alexa-App help : https://github.com/matt-kruse/alexa-app
 
-Registration pag: http://alexacommuteinforeg.us-east-1.elasticbeanstalk.com
+Registration page: http://alexacommuteinforeg.us-east-1.elasticbeanstalk.com
 
 
