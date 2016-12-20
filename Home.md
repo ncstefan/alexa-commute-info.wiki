@@ -2,14 +2,14 @@
 
 ### Helpful links:
 
-Alexa-App help: 
+Alexa-App help:  
 https://github.com/matt-kruse/alexa-app
 
-DynamoDB docs: 
-http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Programming.LowLevelAPI.html
+DynamoDB docs:  
+http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Programming.LowLevelAPI.html  
 http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/DynamoDB.html
 
-Registration page: 
+Registration page:  
 http://alexacommuteinforeg.us-east-1.elasticbeanstalk.com
 
 
