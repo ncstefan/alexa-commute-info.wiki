@@ -17,6 +17,9 @@ Granting API access across AWS accounts
 https://aws.amazon.com/blogs/security/delegating-api-access-to-aws-services-using-iam-roles/  
 http://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-api.html
 
+Cross-Account DynamoDB access  
+https://dzone.com/articles/cross-account-access-control-with-amazon-sts-fordy
+
 Registration page:  
 http://alexacommuteinforeg.us-east-1.elasticbeanstalk.com  
 
