@@ -13,6 +13,9 @@ http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Programming.LowL
 http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/DynamoDB.html. 
 http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_GetItem.html
 
+Using local AWS credentials file  
+Set lambda env. variable AWS_CREDENTIAL_PROFILES_FILE = "./credentials"
+
 Granting API access across AWS accounts  
 https://aws.amazon.com/blogs/security/delegating-api-access-to-aws-services-using-iam-roles/  
 http://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_switch-role-api.html
